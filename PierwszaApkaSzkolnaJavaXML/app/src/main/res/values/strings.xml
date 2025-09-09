@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PierwszaApkaSzkolnaJavaXML</string>
+    <string name="fname_and_sname_placeholder">Twoje imie i nazwisko</string>
+    <string name="man">Mężczyzna</string>
+    <string name="woman">Kobieta</string>
+    <string name="your_age_placeholder">Podaj swój wiek:</string>
+    <string name="goto_second">Idź do drugiego ekranu</string>
+    <string name="second_hello">Witaj świecie!</string>
+    <string name="color_change">Zmień kolor</string>
+</resources>
