@@ -1,5 +1,8 @@
 package com.example.cyferkijavaxml;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class MathSingleton {
 
     private static MathSingleton _mathSingleton;
@@ -27,4 +30,13 @@ public class MathSingleton {
         return (a / _mathSingleton.gcd(a, b)) * b;
     }
 
+    public List<Integer> divisors(int n) {
+        List<Integer> divisorsList = new ArrayList<>();
+        for (int i = 1; i <= n; i++) {
+            if (n % i == 0) {
+                divisorsList.add(i);
+            }
+        }
+        return divisorsList;
+    }
 }

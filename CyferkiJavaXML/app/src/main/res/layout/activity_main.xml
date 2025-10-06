@@ -17,4 +17,10 @@
             android:text="NWD I NWW"
             android:layout_marginVertical="25.dp"
             android:id="@+id/gotoGcdLcm"/>
+    
+    <Button android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dzielniki"
+            android:layout_marginVertical="25.dp"
+            android:id="@+id/gotoDivisors"/>
 </LinearLayout>

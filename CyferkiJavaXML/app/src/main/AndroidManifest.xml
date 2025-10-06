@@ -12,6 +12,9 @@
             android:supportsRtl="true"
             android:theme="@style/Theme.CyferkiJavaXML">
         <activity
+                android:name=".DivisorsActivity"
+                android:exported="false"/>
+        <activity
                 android:name=".GcdLcmActivity"
                 android:exported="false"/>
         <activity

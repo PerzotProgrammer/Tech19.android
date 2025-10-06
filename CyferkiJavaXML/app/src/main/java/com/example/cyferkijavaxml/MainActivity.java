@@ -23,11 +23,14 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        Button button = findViewById(R.id.gotoGcdLcm);
-        Intent intent = new Intent(this, GcdLcmActivity.class);
+        Button gcdLcmButton = findViewById(R.id.gotoGcdLcm);
+        Intent gcdLcmintent = new Intent(this, GcdLcmActivity.class);
 
-        button.setOnClickListener(click -> {
-            startActivity(intent);
-        });
+        Button divisorsButton = findViewById(R.id.gotoDivisors);
+        Intent divisorsIntent = new Intent(this, DivisorsActivity.class);
+
+        gcdLcmButton.setOnClickListener(click -> startActivity(gcdLcmintent));
+
+        divisorsButton.setOnClickListener(click -> startActivity(divisorsIntent));
     }
 }
